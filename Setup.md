@@ -2,7 +2,7 @@
 
 ## Requirements:
 
-1.) A credit card
-2.) Node.JS v12+
-3.) Discord.JS v11.5.1
+1.) A credit card (For VPS) 
+2.) Node.JS v12+ 
+3.) Discord.JS v11.5.1 
 
