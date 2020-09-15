@@ -52,6 +52,8 @@ Run **npm init**
 
 **NEXT:** Run **npm i discord.js@11.5.1** and press enter.
 
+After installing discord.js, run **npm i moment** and press enter.
+
 Once that's completed, run **node index.js** and your bot should be alive.
 
 ---
