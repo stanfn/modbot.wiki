@@ -2,7 +2,7 @@
 
 👋 Welcome! These instructions include setup for modbot.
 
-❤️ Please support modbot by joining my Discord server or inviting my [bot](https://github.com/stanfn/covid-tracker/) It's free and helps me grow my channel and bot.
+❤️ **Please support modbot by joining my Discord server or inviting my [bot](https://github.com/stanfn/covid-tracker/) It's free and helps me grow my channel and bot.**   
 ➡️ https://discord.gg/vuW2Nx9
 
 ## Requirements:
