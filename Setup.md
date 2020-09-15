@@ -4,6 +4,8 @@
 
 ❤️ **Please support modbot by joining my Discord server or inviting my [bot](https://github.com/stanfn/covid-tracker/) It's free and helps me grow my channel and bot.**   
 ➡️ https://discord.gg/vuW2Nx9
+➡️ Please also **Star** by doing the following:
+![Star this Repo](https://cdn.discordapp.com/attachments/738246770902958131/755295408166797393/unknown.png)
 
 ## 👉 Requirements:
 
