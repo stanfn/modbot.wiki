@@ -6,4 +6,4 @@ Click below to go to it:
 
 [Setup](https://github.com/stanfn/modbot/wiki/setup/)
 
-[License](https://github.com/stanfn/modbot/license/)
+[License](https://github.com/stanfn/modbot/blob/master/LICENSE)
