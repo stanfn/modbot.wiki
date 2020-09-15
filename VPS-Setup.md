@@ -26,3 +26,6 @@ Sign in into the Console
 ## 👉 Dashboard
 
 Once you've made it to the dashboard, you can follow [this tutorial](https://shiffman.net/a2z/bot-ec2/) to get your bot up and running.
+
+---
+(the tutorial above uses forever to keep your bot up, i recommend pm2)
