@@ -24,3 +24,13 @@ Then click the green **Code** button.
 ---
 
 Once you've done that, click the little clipboard icon and you should have the .git URL copied.
+
+---
+
+## 👉 Open Visual Studio Code
+Next, click the little icon on the top left and then click **Clone Repository**
+![Image](https://cdn.discordapp.com/attachments/738053243745075270/755279446877011978/unknown.png)
+
+---
+
+Select where you'd like the cloned files to be at and then open it.
