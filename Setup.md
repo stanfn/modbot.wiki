@@ -7,7 +7,7 @@
 
 ## 👉 Requirements:
 
-- Node.JS v12+   
+- Node.JS v11+   
 - Discord.JS v11.5.1    
 - Visual Studio Code  
 ---
@@ -49,5 +49,9 @@ If you're on:
 Run **npm init**
 
 **Keep pressing ENTER until you reach "Is this OK? (yes)", reply with yes and press enter.**
+
+**NEXT:** Run **npm i discord.js@11.5.1** and press enter.
+
+Once that's completed, run **node index.js** and your bot should be alive.
 
 ---
