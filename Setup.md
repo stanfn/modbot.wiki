@@ -1,4 +1,4 @@
-![Setup](https://cdn.discordapp.com/attachments/738053243745075270/755074167203823726/image0.png)
+![Setup](https://cdn.discordapp.com/attachments/738053243745075270/755270810712801290/image0.png)
 
 👋 Welcome! These instructions include setup for modbot.
 
