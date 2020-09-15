@@ -8,13 +8,19 @@
 ## 👉 Requirements:
 
 - Node.JS v12+   
-- Discord.JS v11.5.1   
-
+- Discord.JS v11.5.1    
+- Visual Studio Code  
 ---
 
 ## 👉 Go to the link below.
 [Link](https://github.com/stanfn/modbot/)
 
 Then click the green **Code** button.
+
+---
+
 ![Main Page](https://cdn.discordapp.com/attachments/738053243745075270/755276427967856730/unknown.png)
 
+---
+
+Once you've done that, click the little clipboard icon and you should have the .git URL copied.
