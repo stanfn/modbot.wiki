@@ -5,8 +5,16 @@
 ❤️ **Please support modbot by joining my Discord server or inviting my [bot](https://github.com/stanfn/covid-tracker/) It's free and helps me grow my channel and bot.**   
 ➡️ https://discord.gg/vuW2Nx9
 
-## Requirements:
+## 👉 Requirements:
 
 - Node.JS v12+   
 - Discord.JS v11.5.1   
+
+---
+
+## 👉 Go to the link below.
+[Link](https://github.com/stanfn/modbot/)
+
+Then click the green **Code** button.
+![Main Page](https://cdn.discordapp.com/attachments/738053243745075270/755276427967856730/unknown.png)
 
