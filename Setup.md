@@ -34,3 +34,20 @@ Next, click the little icon on the top left and then click **Clone Repository**
 ---
 
 Select where you'd like the cloned files to be at and then open it.
+
+---
+
+## 👉 Open the terminal:
+
+If you're on:
+- MacOS, run **cmd + shift + p**,  
+- Windows, run **ctrl + ` + p**
+
+---
+
+## 👉 Once your terminal/powershell is opened:
+Run **npm init**
+
+**Keep pressing ENTER until you reach "Is this OK? (yes)", reply with yes and press enter.**
+
+---
